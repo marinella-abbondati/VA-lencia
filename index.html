@@ -236,7 +236,7 @@
   .profile-points{ list-style: none; margin: 0; padding: 0; max-width: 62ch; }
   .profile-points li{ padding: 14px 0; border-top: 1px solid var(--line); color: var(--ink-soft); }
   .profile-points li:last-child{ border-bottom: 1px solid var(--line); }
-  .profile-note{ margin: 22px 0 0; max-width: 62ch; color: var(--ink-soft); }
+  .profile-body .profile-note{ margin: 40px 0 0; max-width: 62ch; color: var(--ink-soft); }
   .profile-points strong{ color: var(--ink); font-weight: 600; margin-right: 4px; }
   .book-panel{ display:block; }
   .book-panel > p{ margin: 0 0 28px; max-width: 56ch; }
@@ -254,12 +254,26 @@
   .opt{ font-weight: 400; color: var(--ink-soft); }
   .form-status{ margin: 0; font-size: 0.88rem; color: var(--accent); min-height: 1.2em; }
   .form-status.error{ color: #9B3A32; }
+  .wa-float{
+    position: fixed; right: 20px; bottom: 20px; bottom: calc(20px + env(safe-area-inset-bottom));
+    z-index: 100;
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--accent); color: var(--bg);
+    font-size: 0.92rem; font-weight: 500; text-decoration: none;
+    padding: 13px 20px 13px 16px; border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.14);
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+  .wa-float svg{ width: 22px; height: 22px; flex: 0 0 auto; }
+  .wa-float:hover{ background: var(--ink); transform: translateY(-1px); }
+  .wa-float:focus-visible{ outline: 3px solid var(--ink); outline-offset: 3px; }
+  @media (max-width: 480px){ .wa-float{ right: 14px; padding: 12px 16px 12px 14px; } }
   .btn-row{ display:flex; flex-wrap:wrap; gap: 12px; }
   .btn-outline{ background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 14px 25px; }
   .btn-outline:hover{ background: var(--ink); color: var(--bg); }
 
   footer{
-    padding: 30px 0 50px;
+    padding: 30px 0 96px;
     font-size: 0.78rem;
     color: var(--ink-soft);
     text-align: center;
@@ -296,7 +310,7 @@
     <div class="meta-strip">
       <div><span class="k">Languages</span><span class="v">English · Spanish · Finnish</span></div>
       <div><span class="k">Based in</span><span class="v">Valencia, Spain</span></div>
-      <div><span class="k">Typical hours</span><span class="v">09:30–16:00 CET, flexible on request</span></div>
+      <div><span class="k">Support</span><span class="v">In person and remote</span></div>
     </div>
   </div>
 </section>
@@ -316,7 +330,7 @@
         <li><strong>Patient with big transitions.</strong> Raising a family and managing international moves has taught me how overwhelming change can feel, and how to make it manageable.</li>
         <li><strong>Travel planning is a particular strength.</strong> I enjoy finding the route, the timing and the price that make a complicated trip work.</li>
       </ul>
-      <p class="profile-note">I began this work in Havana, a challenging working environment, where I honed my skills helping people with travel, paperwork and everyday admin. I now live in Valencia, where I've developed a good understanding of the systems here too.</p>
+      <p class="profile-note">I began this work in Havana, a challenging working environment, where I honed my skills helping people with travel, paperwork and everyday admin. I now live in Spain, where I've developed a good understanding of the systems here too.</p>
     </div>
   </div>
 </section>
@@ -397,7 +411,7 @@
     <div class="case reveal">
       <h3>Taking the headache out of a UK visa application</h3>
       <p>Mark, a UK citizen living in Cuba, needed to apply for a UK family visit visa for his Cuban wife. Her first application was refused, and he came to me for translations of the extra documents needed for a repeat application.</p>
-      <p>I translated the documents and supported Mark with the application process.</p>
+      <p>I translated the documents and went on to handle the application itself, as a complete service.</p>
       <div class="case-outcome">
         <span class="label">Outcome</span>The repeat family visit visa application was approved.
       </div>
@@ -446,8 +460,8 @@
     </div>
     <div class="avail-row reveal">
       <div>
-        <div class="v">Typically 09:30–16:00</div>
-        <div class="k">Live assistance, Monday to Friday (CET). Evenings and other times are possible on request.</div>
+        <div class="v">Flexible</div>
+        <div class="k">Live assistance by arrangement. Tell me what you need and when, and I'll confirm whether I can help.</div>
       </div>
       <div>
         <div class="v">To a deadline</div>
@@ -531,6 +545,11 @@
 <footer>
   Marinella Abbondati | Bilingual personal assistant, Valencia
 </footer>
+
+<a class="wa-float" href="https://wa.me/34661120763?text=Hello%20Marinella%2C%20I%20found%20you%20through%20your%20website." target="_blank" rel="noopener" aria-label="Message Marinella on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+  WhatsApp
+</a>
 
 <script>
   const items = document.querySelectorAll('.reveal');
